@@ -1,0 +1,13 @@
+_version = 6
+
+[server]
+	# KB/s of far terrain sent to each player. The default of 500 swamps slow connections.
+	playerBandwidthLimit = 150
+
+[client.advanced.autoUpdater]
+	# The pack pins this mod to match its shader support, so it must not update itself.
+	enableAutoUpdater = false
+
+[common.logging.warning]
+	# Chat warning about the Java garbage collector; nothing a player needs to act on.
+	showGarbageCollectorWarning = false

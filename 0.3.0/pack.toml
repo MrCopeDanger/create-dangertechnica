@@ -1,0 +1,13 @@
+name = "Create Aeronautics SMP"
+author = "cope"
+version = "0.3.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "7f12e11beab03cf7e6e02f01658c4f5ac534385da7b5039e4c03b1c3f3df6ef7"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.269"

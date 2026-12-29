@@ -1,0 +1,9 @@
+{
+  "type": "create:crushing",
+  "ingredients": [ { "item": "create:limestone" } ],
+  "processing_time": 250,
+  "results": [
+    { "chance": 0.3, "id": "create:crushed_raw_lead" },
+    { "chance": 0.3, "id": "cgs:lead_nugget" }
+  ]
+}

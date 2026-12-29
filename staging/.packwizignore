@@ -1,0 +1,5 @@
+*.jar
+*.mrpack
+.git*
+README.md
+/icon.png

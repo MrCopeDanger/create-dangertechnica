@@ -1,0 +1,96 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = false
+  is_enabled = true
+  randommode = false
+  layout_index = 0
+}
+
+element {
+  element_type = image
+  instance_identifier = smp_dangertechnica
+  source = [source:local]/config/fancymenu/assets/dangertechnica.png
+  anchor_point = top-centered
+  x = -88
+  y = 41
+  width = 176
+  height = 49
+}
+
+element {
+  element_type = image
+  instance_identifier = smp_logo
+  source = [source:local]/config/fancymenu/assets/logo.png
+  anchor_point = top-centered
+  x = -110
+  y = 4
+  width = 220
+  height = 49
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = smp_join_server_button
+  label = Join Server
+  anchor_point = element
+  anchor_point_element = mc_titlescreen_realms_button
+  x = 0
+  y = -48
+  width = 200
+  height = 20
+  stay_on_screen = true
+  button_element_executable_block_identifier = smp_join_block
+  [executable_block:smp_join_block][type:generic] = [executables:smp_join_action;]
+  [executable_action_instance:smp_join_action][action_type:joinserver] = 192.168.1.179:25566
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+  is_hidden = false
+  anchor_point = element
+  anchor_point_element = mc_titlescreen_realms_button
+  x = 0
+  y = -24
+  width = 200
+  height = 20
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+  is_hidden = false
+  anchor_point = element
+  anchor_point_element = mc_titlescreen_realms_button
+  x = 0
+  y = 0
+  width = 200
+  height = 20
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_logo_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_splash_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_realms_notification_icons_widget
+  is_hidden = true
+}
+

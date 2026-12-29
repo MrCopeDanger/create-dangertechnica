@@ -1,0 +1,4 @@
+*.jar
+*.mrpack
+.git*
+README.md

@@ -1,0 +1,123 @@
+# ==============================================================
+#   AnalogLib (client)
+# ==============================================================
+
+[__config__]
+configVersion = 1
+
+# --------------------------------------------------------------
+#   Audio
+# --------------------------------------------------------------
+
+[volume_playback]
+	# Controls master volume for all audio streams (0% to 100%).
+	# Default: 1.0
+	# Range: 0.0 .. 1.0
+globalVolume = 1.0
+	# Applies acoustic occlusion and reverb through installed Sound Physics mods when available.
+	# Default: true
+soundPhysicsEnabled = true
+	# Controls whether multiple sources broadcasting identical audio streams play simultaneously or collapse to the single closest source to the player.
+	# Default: true
+streamOverlap = true
+	# Controls the maximum number of simultaneous audio streams played by a single receiver or speaker host during co-channel interference.
+	# Default: 3
+	# Range: 1 .. 10
+maximumAudioSourcesPerHost = 3
+	# Identical streams started with different position offsets within this tick window will be merged. Otherwise they will overlap.
+	# Default: 100
+	# Range: 0 .. 600
+transmissionMergeThresholdTicks = 100
+	# How long in seconds a stream stays in standby mode before being released. Higher values keep streams ready longer at increased resource cost.
+	# Default: 90
+	# Range: 10 .. 600
+streamInactivityTimeoutSeconds = 90
+
+[spatial_stereo]
+	# Controls stereo rendering for audio with in-world spatial presence (e.g. Boombox, Radio, Speaker).
+	# Default: "SPATIAL"
+spatialStereoMode = "SPATIAL"
+	# Controls stereo rendering for audio played directly to the player (e.g. portable player).
+	# Default: "STEREO"
+staticStereoMode = "STEREO"
+	# Separation distance in blocks between left and right virtual speakers when Spatial mode is selected.
+	# Default: 2.0
+	# Range: 0.1 .. 5.0
+stereoSpeakerWidth = 2.0
+	# Blends left and right audio channels. 100% = full stereo separation (no blending), 0% = mono (equal distribution across ears).
+	# Default: 0.5
+	# Range: 0.0 .. 1.0
+crossfeedThreshold = 0.5
+
+# --------------------------------------------------------------
+#   Caching & Storage
+# --------------------------------------------------------------
+
+[audio_cache]
+	# Caches downloaded audio locally for instant playback and offline support.
+	# Default: true
+enableAudioCaching = true
+	# Maximum audio tracks that can be processed in the background at the same time.
+	# Default: 3
+	# Range: 1 .. 10
+maxConcurrentAudioDownloads = 3
+	# Automatically compresses cached audio files beyond the configured size threshold to save disk space. Disable for full original audio fidelity.
+	# Default: true
+enableCacheCompression = true
+	# Bitrate in kbps to target for compression.
+	# Default: 128
+	# Range: 64 .. 320
+cacheCompressionBitrateKbps = 128
+	# Only files exceeding this file size threshold will be compressed, other files are left unchanged.
+	# Default: 10
+	# Range: 1 .. 1024
+cacheCompressionThresholdMb = 10
+	# Maximum disk space in MB used for cached tracks before oldest entries are pruned. Set to 0 to disable size-based pruning.
+	# Default: 512
+	# Range: 0 .. 1048576
+maxAudioCacheSize = 512
+	# How many days cached audio is kept before expiration. Set to -1 to never expire.
+	# Default: 7
+	# Range: -1 .. 365
+maxAudioTimeToLive = 7
+	# Custom folder path for cached audio. Defaults to .analoglib/audio/cache.
+	# Default: ""
+customCachePath = ""
+
+[audio_library]
+	# Custom folder path for audio library. Defaults to .analoglib/audio/library.
+	# Default: ""
+customLibraryPath = ""
+
+# --------------------------------------------------------------
+#   Dependencies & Setup
+# --------------------------------------------------------------
+
+[ytdlp]
+	# Optional path to yt-dlp executable. Defaults to auto-detect.
+	# Default: ""
+customYtDlpPath = ""
+	# Optional path to any JavaScript runtime (e.g. deno, bun, nodejs), used by yt-dlp for challenge solving. Defaults to auto-detect.
+	# Default: ""
+customJsRuntimePath = ""
+	# Silences messages when yt-dlp is not installed or outdated.
+	# Default: false
+suppressYtDlpWarnings = true
+
+# --------------------------------------------------------------
+#   Diagnostics
+# --------------------------------------------------------------
+
+[logging]
+	# Writes debug diagnostics to log.
+	# Default: false
+enableDebugLogging = false
+
+[onboarding]
+	# Internal check that onboarding setup is complete or not.
+	# Default: false
+onboardingCompleted = true
+	# Internal list of completed onboarding setup modules.
+	# Default: []
+completedOnboardingModules = ["analoglib:2", "analogaudio:3"]
+

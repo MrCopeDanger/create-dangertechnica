@@ -1,0 +1,13 @@
+name = "Open Parties and Claims - Essentials"
+filename = "opac_essentials-2.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/u0lYa0ln/versions/vMdgVil2/opac_essentials-2.3.jar"
+hash-format = "sha512"
+hash = "1e0f911f0bb018f2780b74422403facec12a5061b97c2276d4174aa8c9c30d01ed6cc4d874561e02b058636c1a71833a98e9e11708f885e610b01d2a47431c77"
+
+[update]
+[update.modrinth]
+mod-id = "u0lYa0ln"
+version = "vMdgVil2"

@@ -1,0 +1,943 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/chunky.pw.toml"
+hash = "68cc51e721e993a8b7a2cbaf45369933b22b07a9c82327ab14757ee10684aa81"
+metafile = true
+
+[[files]]
+file = "mods/craterlib.pw.toml"
+hash = "7a95111496e5493d386e41154faadc08b1c62e5ae86d8dfa732c3abffea509ba"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics.pw.toml"
+hash = "19005d189b90d95b5b981784480f1a39bf24022535f71b9afd7175e17216a038"
+metafile = true
+
+[[files]]
+file = "mods/create.pw.toml"
+hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
+metafile = true
+
+[[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "7572347e294b9674d207995e0fbec16f84e01ab80fc1988ceb2332c58b292dac"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
+metafile = true
+
+[[files]]
+file = "mods/konkrete.pw.toml"
+hash = "5707b722541648df013644f3b4d50083c77965d536f219df9fac5026f6103777"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "51e129832b04acd57da470fc41725bad5e101b6a6b1d4901fd8ea7a92b14e13d"
+metafile = true
+
+[[files]]
+file = "mods/melody.pw.toml"
+hash = "9dff522b00f5269538d0351536f34b22384996de30be454ef1369f1b1e5c1aeb"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "6f58d8d46e899edf8825be7debebe72ce0f78eac9c415d886509f6de019078d7"
+metafile = true
+
+[[files]]
+file = "mods/platform.pw.toml"
+hash = "a76b6068b10171b1fc244d5cb0a9dfbd0694b33e25c62eeeb5726c73d297cd3d"
+metafile = true
+
+[[files]]
+file = "mods/sable.pw.toml"
+hash = "00838cfa74376ea3a0cf52292d541f6a03f782ed0c2391211b3275a19984566d"
+metafile = true
+
+[[files]]
+file = "mods/sdlink.pw.toml"
+hash = "2037c01b68f261d9ca033b1166cf32d63ddb5dc66b69e03d5d5fb24f22a9707e"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "0072e26c15b5e885df169cfe7ae8268cf73d47da68b59de05c55fb1e1062e51a"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "5995decc8738d7ddccec218dfa1ed95db9eca5bb64c98fd2cede8bf9bbc837c2"
+metafile = true
+
+[[files]]
+file = "mods/vanillabackport.pw.toml"
+hash = "0ea8ab3c8eebc336062f5e2da28c50f460fdc555913a9a66e4f27972c3a5e1ef"
+metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "d1fbd93ae7b09915f0da017a8e0b46553c085c2a562b95c85c447e25ad0d4f5f"
+preserve = true
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/assemble.png"
+hash = "0f0b6acfca66c834b30c224e32906a1d58f33d638a644a3749e5d971696a6647"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/clipboard.png"
+hash = "f30cc495f2a018802014bbc5fd929ec240d147424223447f578a32f01e6dc8af"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/computer.png"
+hash = "755f4d92a79dae7b5da38c9f4f9771f64c04feb6c65bba660b1f3124f3064849"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/curiosities.png"
+hash = "7bffef9fe5e07c38367130306187d0022b0302d96eef6c63d26fd5f95dc46e6d"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/curiosities_2.png"
+hash = "40407547967add4a328dfaa7c77de27fb26e9acdd09382881eac59dcbc6d6a8a"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/display_link.png"
+hash = "adfb4c00d9c70bf4c12b3798753cb09dfa15cac80c8255dd0b45ab82039eeec7"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/factory_gauge.png"
+hash = "bcee024ef091d55f280fb214b6cb0f1aabb0342285c564ddfe7f89a8a273a7e7"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/filters.png"
+hash = "dca10727111430d49a331b30c538640a2fdf825ac05ed380e46caab469be6c6f"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/filters_2.png"
+hash = "05420c28d13b5020bc741d4103151845c83049f8dcfea29a7a96e2a7ece07b20"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/frogport_and_mailbox.png"
+hash = "b00759ba1195b13ff13aa91b457b401d3df7f76aedcee9b77aeea2ddd65d1786"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/logo.png"
+hash = "e9c9b5c355c436fcdce4cec263d4c430f60b9dc561e0b2c5a6ae119f68ef7ee6"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/player_inventory.png"
+hash = "c42fa1c562222417293d7504d0ae4c3afb818f07812bedf074c702521cd0a104"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/requester.png"
+hash = "2153c2bd12cfd52183702be7a7e7c773c1ca05a97077ce1b377427f2605a18b1"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/schedule.png"
+hash = "a1aa566e955374f310d74b1b9cd2c3b9f827b89a47cfed24b7e9182f19411d95"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/schedule_2.png"
+hash = "027f8339a9975e9c9c45606abd8be3bfec470e7ca5744f2d1eed9b75dd6e9656"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/schematics.png"
+hash = "429fd4a2857a454bc5fe0311a27f27d61f85a279ed8007b982f1af82594e1469"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/schematics_2.png"
+hash = "1a30f033792626f9ed2b69c8584a9fea80d99da2a61ea7d8d00fa8416ed52fa6"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/sequencer.png"
+hash = "175308cdc7f117b7f94eeb391e37d7259d976248ff6990b54b21166449dccec3"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/stock_keeper.png"
+hash = "3b0d0f76b78ebf6d85080f2b451bc463a9704d9eb82d29006ae34ebc4358c669"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/stock_keeper_categories.png"
+hash = "fc589e8e1a4bef6c5edc12090fa3e07f1a4859411a0d4d8a7884949113d68b7f"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/threshold_switch.png"
+hash = "2c5b8da10ce7b376681228921d753e915f538c214db6e978458231c4782d436f"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/title/background/panorama_0.png"
+hash = "6c08e89b5220c1411d33df11aa526e3b8b4c2310007d4959a716a3dfbd1adaa1"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/title/background/panorama_1.png"
+hash = "2b2444f039e1ae7a28035e571576a60c120621356c2100e49d4260eb44482154"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/title/background/panorama_2.png"
+hash = "4a4994b8b945d11cdec745ca1a97b31d2ef8bd8d08673df2020aef031c325121"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/title/background/panorama_3.png"
+hash = "2d2886e85e339eabe81c969cdc70750e230f763c9f81eae6a93c0943e2f32d78"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/title/background/panorama_4.png"
+hash = "da10713edf8764d82e69c941cbf50395443eb7fd39bde199150fbde22b5ccb05"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/title/background/panorama_5.png"
+hash = "7ca9b951da40c4aa9058bee86300baaf986f3df5043ec01dc5fa0223400137d5"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/toolbox.png"
+hash = "95adab528f43263f50b829fcc70cd12e37402d73eebc6d20870f14c5c8c6e8c5"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/create/textures/gui/value_settings.png"
+hash = "859e37924cb875fe0e092b9e7bca061aa8b7ad5159b117702ea55506a0715ff4"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/book.png"
+hash = "5478ebd94d401c5de4550ddcfb75795ee56d0256c6a77c14bdd932d1a4d587b7"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/anvil.png"
+hash = "8a9caeb67181907bff5de5c4ace815697e226633c6af15412b28ad821ea42844"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/beacon.png"
+hash = "8c536e1b503a46ffbffa1ee9157ed6aa0669eb597efe808acd60358b2f51bc57"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/blast_furnace.png"
+hash = "0c6be219e82d59f2dc75cb9ed7871b0c840cfba353e17c3561db1a12866f0731"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/brewing_stand.png"
+hash = "c5b29278f007b2234a164063082d9e4540fbe52cd8f7e0e474490d9e658fe329"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/cartography_table.png"
+hash = "e3d6b9fd60e40ec8b52c1c8b9964275dae93b2ba2146ee24bd168ad1e4f7b18a"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/crafter.png"
+hash = "ac813f827c0b4b5eb19176320e1f6cee270285340704b45be9107c66fe7a46a3"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/crafting_table.png"
+hash = "79941bea97ac690fd22bfd4f5ac3c02de357dd64ca5278948bda393165583c21"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/creative_inventory/tab_inventory.png"
+hash = "fcdd9b9031a589c091b52f0729bb1239e4032537c6872d68c8eb3051b39258e2"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/creative_inventory/tab_item_search.png"
+hash = "e6ef045335610f13419d009d5f0ca5e57d9385dca653f8681677833fd7736338"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/creative_inventory/tab_items.png"
+hash = "1582a4f1cb30ca9aab20242621e415b0a677d3f023529d309f477ee69442e8bc"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/dispenser.png"
+hash = "75ff7d418073ad332e835b43a1c7b2f4e74b8f71099380417887f068a314cd17"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/enchanting_table.png"
+hash = "7e1058f71fac691b9952f4af707e3f576162725108225c1666a18781b3907846"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/furnace.png"
+hash = "850c03cf725b677f721844a3f060fd225f2acd297b8e2b4dea1e374d7a819209"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/gamemode_switcher.png"
+hash = "8151452b9863782a129064e033187c57e94b248161d61537450cf049b8f87c11"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/generic_54.png"
+hash = "94aeec467bb9290c744f8368b62e2343c6dbf063df2c479d9d8c9996b7492a35"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/grindstone.png"
+hash = "9839593397c6735bcebebd302a0d86a81c694da612ac6a27196404bb44491915"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/hopper.png"
+hash = "fb5be9227cfe4605cd1150b2335efc73ebe77788abd75bbd8d41b4c93f390865"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/horse.png"
+hash = "994705f4e526fdbb577851be2e8efd7a5fd155f7d9e83fdb56eded9ee37624e5"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/inventory.png"
+hash = "b6af4c16bac5baf3c299c2d29906945efea8c8944f128f57bcbcbef86e4f31c7"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/loom.png"
+hash = "8cb3fbb75b1e32477c53cb8de4d50ad89441204c0ecc7212ae49a8e405e56e53"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/shulker_box.png"
+hash = "80bf194eef44dfd8fe6d2838780a4f334e07ea5f679c193b55bc4068a9f0dbc3"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/smithing.png"
+hash = "2465ec3a43025b279eeca3e800bba3d718bfc6ac3cf946588cdcf37aa010c4e5"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/smoker.png"
+hash = "429f88f0735f4b3f787873f6a88f1a36f5f06050aa07de13183b8dc74e1c047d"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/stonecutter.png"
+hash = "4142549625e625d50e1b48ed46c17c216121b93d282fe2eb0d2e853a6c8900ac"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/container/villager.png"
+hash = "2fec46d27a7154708b599d33c958b19378b1f66629d848909f35fa4f68e1be2a"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/footer_separator.png"
+hash = "bb31f47a142d65c7510c9cdf871055c016c1df23780971add12613fe655422c5"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/header_separator.png"
+hash = "3c324af6ebad0ac77e1c03ecf022826930cd7f339288b0fb9884c27f3ece8590"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/inworld_footer_separator.png"
+hash = "bb31f47a142d65c7510c9cdf871055c016c1df23780971add12613fe655422c5"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/inworld_header_separator.png"
+hash = "3c324af6ebad0ac77e1c03ecf022826930cd7f339288b0fb9884c27f3ece8590"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/inworld_menu_background.png"
+hash = "cfeccb02746e608e160565175b0ca80bec7bc57e49df05e94ef64082d5d15055"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/inworld_menu_list_background.png"
+hash = "9b272747c1411ee16f36d17190fcc722e72a5402230fa028252365b63219cd24"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/menu_background.png"
+hash = "cfeccb02746e608e160565175b0ca80bec7bc57e49df05e94ef64082d5d15055"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/menu_list_background.png"
+hash = "9b272747c1411ee16f36d17190fcc722e72a5402230fa028252365b63219cd24"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/recipe_book.png"
+hash = "1e9c96fe0b594a31b8131c6258c8a1338a28acb1d147cd08f9c540e38895c759"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/anvil/text_field.png"
+hash = "1befc7880b03eaab918bd559d92e7ff6cd6f546ea4be3b9d62a8a0a7f82db6df"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/anvil/text_field_disabled.png"
+hash = "ba6e056e9a4914784f3281030bf79084da6588b2a19d5f357aa1ae5a3e82573f"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/beacon/button.png"
+hash = "663f66c7826402c1d9e46c82180e54e038aa3a95adb9fc3e7dd3c645baa5f5fa"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/beacon/button_disabled.png"
+hash = "0809ed8b195961873d6b72059b41c76fdbffad48c6257bd2f478591fbb954978"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/beacon/button_highlighted.png"
+hash = "a1c3a2acc2e535f3c6e20622d7929b56e0908702dac6729821e203bd1f45573c"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/beacon/button_selected.png"
+hash = "e95de7933e2d736d0aa90414eaff0a4f7ce99f2ccf8682f2ea49b2975c7b820f"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/bundle/background.png"
+hash = "5c87fc4ce186f6ac632dceb998fe893952038cb29c31e587ab230fefe052f4d7"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/bundle/background.png.mcmeta"
+hash = "b6f19bc9a64588b558ca1123ec5e6d197249201ccd2eee7cbefef5e7f288aa9a"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/bundle/blocked_slot.png"
+hash = "3c54fba996335c091e5be302b8deb930a820ca13a8dc8536a2289ac814931bd8"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/bundle/slot.png"
+hash = "271d2db2160fe55b20f25a3f8070e5be30a51fd9139d4847dc311f2cc79608ad"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/scroller.png"
+hash = "8e5af579550734bad30be2695dbe24d8e8bcb3eb5213c4d2fb81ab8a21e3981c"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/scroller_disabled.png"
+hash = "e5fec220bc6dd87dd959863b2bb8aae76cc188ef785eea54049da3e120676c15"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_1.png"
+hash = "e2324143fbeefd834835748e38768f20987e4eb0a06f151609b16d759f7c4073"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_2.png"
+hash = "5a8cc70fd61ce2efbd097c19c0d37b01c0236c199a3177ae584a053524def0f9"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_3.png"
+hash = "22b1cb45ebe7581d88939d8d0744c2aa8eeb4a077bdfcf671967b6cb2f11fd47"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_4.png"
+hash = "61f7129e6acb9e3da7bd4dc96e737084a72856ea9d7110d11ad29f3b63cc999a"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_5.png"
+hash = "449c5f134ccfa8a25cc9c595e2f57d20ad5a58e32ab13e2f2e878f791e8e0f13"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_6.png"
+hash = "ea2801a6a7431242528f81697581acc2be3241fee255b5df2e2bf4bf8c582c16"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_7.png"
+hash = "7a200713e180bb56fd90c3fef26ae90287ac89e884f9b940d94756125b8c53a7"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_1.png"
+hash = "0cbc671f475593d7c05acc8fe086dd9e14f25f4a9689970f99d8d2704f4ef990"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_2.png"
+hash = "d9074b78c311ecd7cb51e498259cfc83d7aaf6c644054aac96cd152ed5767994"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_3.png"
+hash = "aa83168fcf746415c55e2e1b04cc0b8e69d40f2fad06849bd19f6857cee194f0"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_4.png"
+hash = "312e523134a6d15431e71ce01a585c60a0ad4bcdb4ce073be619ac6afec660ce"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_5.png"
+hash = "08c633a5e81e59e6bd3d5682be30854b4c67d11e4258aa984151d24bec32f556"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_6.png"
+hash = "95d2bd9d9fe93912f3875aa97a205b18c9bd9202a71e7b3d732244c9a95d56f1"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_7.png"
+hash = "4945fb52bdcc7bc490cdefa97f12463686e5aff3dbd1061cc1da050ded130f6c"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_1.png"
+hash = "45648a183533a339ed8020568b4d56b423a23be5909c39583a881d883ada44e8"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_2.png"
+hash = "c33bc1b319cb7baa822e43f51a1226e68ca72ea3736ee34ef565ca8390f2987f"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_3.png"
+hash = "bbc8aa3a851e74b215fb54b118dfb62c5a57f6b8a4b694e5d7c8ad4273ba4c60"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_4.png"
+hash = "4a51c0e3d4e16b63e474fc3bd1ca925378fe63079fb999ed2f4a26ab07c7aa10"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_5.png"
+hash = "1b0fe9de1f31089283786ac3c5329e885765773ee05b09b706fedc6dcf1cc803"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_6.png"
+hash = "5a8d633aa22f0a7dfa845dabb08c25db755b903063e77290a2cd2c31192d5479"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_7.png"
+hash = "8942539bb9d074c26190808f4b4c7e35274eacb1eb26d9c2006a340b333624f9"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_1.png"
+hash = "44c8149b534be1e1b12aa2a5990fdc6953921a7a036b565a1a94bb51a2c6b4af"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_2.png"
+hash = "fb87e37f69fc20addec06d964a68c71232e33e44d93e9d38d5d97e8ce67701b4"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_3.png"
+hash = "2ebffa7fc27a7e37231b7edf98a1cf47eea47b8f183e6410dc18b2d8acca53b1"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_4.png"
+hash = "4bf8dbe4df7849b81948bb460424e884e46e752f777cc9cf48728252cb486ac1"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_5.png"
+hash = "c6a1de58ddcda1eeaf7ee9dac66e8d3516cc0c0bf0316b7615ef187fbd0332a0"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_6.png"
+hash = "ea1d0b318e7edb2d19dd8be99aedfb3cdaf79e03ead0bb35f60b782793b4adc2"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_7.png"
+hash = "d1411562c0067f2ce197b0801fb03f5857fd72d42d9e1a689ddd696b518abfd7"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/enchanting_table/enchantment_slot.png"
+hash = "78ddb961649dac020d52231605eaa32964728596e4a04ce8cb61f6adf7b382b0"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/enchanting_table/enchantment_slot_disabled.png"
+hash = "c6f37ad2567fe5589075b33a64f469a8615dd2ec6c00aedb32aa04a6564a3b7b"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/enchanting_table/enchantment_slot_highlighted.png"
+hash = "63dc4873b88148323c3b56f0ccc26c673f6ef46760c9e547b2ceb378abef5bf7"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/horse/armor_slot.png"
+hash = "be68e5feae9f7c39379fc059781308c9bed0b2f84605b8f841cf6399fa7299ac"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/horse/chest_slots.png"
+hash = "6784008bcd004cd087cc669b26df965d34713f52794d395c2ae6ea4a5ce0a016"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/horse/llama_armor_slot.png"
+hash = "19c0869d5e4eb56314d6ce73d184ca7227e7c9cc12f3929556e50474a8bd16be"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/horse/saddle_slot.png"
+hash = "60a887eca23bfd326a638c6e5155d70ce27140758e33b7d1c01220298c5dc3d3"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/inventory/effect_background_large.png"
+hash = "33416d96a5bacb886c3b2c9570fca306bf084cd8aed49979031f3ed8bf024582"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/inventory/effect_background_small.png"
+hash = "9fe48f2b790bfd4802bf1e20ae04cf72ff26f62d1effc8f2c25260c04eaf40ef"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/loom/pattern.png"
+hash = "cdbfef6948c211d1625eaafc3bb01853d09dc8832c072ee4a2efab359a4acf33"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/loom/pattern_highlighted.png"
+hash = "08f7ba190164ea396bd9517e215bc4547b69fabd8fa3c5f96b21a6da3b5faf58"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/loom/pattern_selected.png"
+hash = "ddc1e22537d951d55a746273d433c6f8327f1ceeacf83b51f5571cc60f505518"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/loom/scroller.png"
+hash = "8e5af579550734bad30be2695dbe24d8e8bcb3eb5213c4d2fb81ab8a21e3981c"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/loom/scroller_disabled.png"
+hash = "e5fec220bc6dd87dd959863b2bb8aae76cc188ef785eea54049da3e120676c15"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/slot.png"
+hash = "d95844592da0963c41eed50e0ec189c8cb50977dbf3caeba03ad37e4a9854ff2"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/stonecutter/recipe.png"
+hash = "9f1b79f668c3eef0de095582ed8c35240e5e1058843e6221aafb7116608815e7"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/stonecutter/recipe_highlighted.png"
+hash = "e865e4a47e181b0c317ea27456efccfc9bed189b663c54275d26e2334a2098a5"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/stonecutter/recipe_selected.png"
+hash = "3e3ec83055381b5941b4af3d3b206ed36ce82df3e441b50f0cedf6f0610495c6"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/stonecutter/scroller.png"
+hash = "8e5af579550734bad30be2695dbe24d8e8bcb3eb5213c4d2fb81ab8a21e3981c"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/stonecutter/scroller_disabled.png"
+hash = "e5fec220bc6dd87dd959863b2bb8aae76cc188ef785eea54049da3e120676c15"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/villager/scroller.png"
+hash = "d5f0e8a2851d61fb20c4b92d7ca0e55cd32f8bd821c01efc0bfc0f796322e852"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/container/villager/scroller_disabled.png"
+hash = "80b0b21a949d4529ed0e108fa2ffc6cae52f9468d57ead165cbbe7e564f92c2b"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/popup/background.png"
+hash = "d0dd529f45b5aba58e502de0d154fde53db2e9cccd2127ada0530929a1da43c1"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/popup/background.png.mcmeta"
+hash = "d3906d8904240260155526dea58f707ef22d6752d65eae36131b0bc3f025bd97"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/button.png"
+hash = "e8614d153668f903881f1f9344a9da15f393d50441e11ae2c201ac3484a5db35"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/button_highlighted.png"
+hash = "a6bd72c97564c3df483eabb4dc1bc5e445debb9357e31ca5c630e1daab365695"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/crafting_overlay.png"
+hash = "b31ade38b275e3fe3ab0259ae086b2d810fed565445725e7b00efe998e3cfa6d"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/crafting_overlay_disabled.png"
+hash = "735eb9c281b32300f5f8faee620e57795c21b76059037387bcce6368ab213abb"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/crafting_overlay_disabled_highlighted.png"
+hash = "6ccc779a27419048a70747fda34d421d72a25a4ddb7fec6ec0ceb57412c1b579"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/crafting_overlay_highlighted.png"
+hash = "568f3cb757bf961d8136a14f1cca17b61fd2186ae2dc799fc486452f3ef90a10"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/filter_disabled.png"
+hash = "692e97da88d8dfa2bcde6423254ce85bbe1b395ec42230ad7dc1cdcfac0335f3"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/filter_disabled_highlighted.png"
+hash = "1fd19dc3c4deefaf8516312e363774607896f4e830fef7ad79db27c9ab391773"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/filter_enabled.png"
+hash = "8b7cbdbb1870e1cb8c6db15ae0283d49da5e1ec94a08cbfff4e94ab8410efa11"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/filter_enabled_highlighted.png"
+hash = "deb401eb1f571721e374171a9b028392d5e424052bc7329c869e5364f7d2ba4a"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/furnace_filter_disabled.png"
+hash = "60ab3e6d23d064927ce314fe7c0c674b8a58a5a89f3963dd562797b028a8f50f"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/furnace_filter_disabled_highlighted.png"
+hash = "ae5268e1f0706a9425ec6d16c9d47e2fa8e691b88836f9721fb275987d82b3fa"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/furnace_filter_enabled.png"
+hash = "2e79c829ab39974da4bf2ce4c111a0e53b390e2dcc117c2835a52feac2fa9253"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/furnace_filter_enabled_highlighted.png"
+hash = "7e59c4d39120fa14c476d8362571b6ddc94413e947f7ce9e83bdab71d4a2aad8"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/furnace_overlay.png"
+hash = "a12d99d8d75db3e46f5ca378ff32ef57881890f8026868103e90c876cc760d58"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/furnace_overlay_disabled.png"
+hash = "061c7151c655028708e285a2d375f465aec80fc833ed9809d855996363495301"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/furnace_overlay_disabled_highlighted.png"
+hash = "6b049595014844075b7aa3322359f5a52eae28b0cc899977411ea258cb0f8d51"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/furnace_overlay_highlighted.png"
+hash = "e7b8dc2e4ba9ed4e14ac1de6f96777f41172990ce4c9c1012436b38a334afa70"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/overlay_recipe.png"
+hash = "4cc61e005a5a6e1c349282559aafc9fc714c7823adad5108029d59b1729ae4f1"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/overlay_recipe.png.mcmeta"
+hash = "b6f19bc9a64588b558ca1123ec5e6d197249201ccd2eee7cbefef5e7f288aa9a"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/page_backward.png"
+hash = "852316b5b191310491c121f76f02e06ea0665e35b5b37e29b844f10f0ddc7ee0"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/page_backward_highlighted.png"
+hash = "a2040a7652153b78161ed66039ef1304f6500cf578e8d0a0a81f94613939f08c"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/page_forward.png"
+hash = "e6c8987d72bcc0f8d1c518451d77f64e9a5a976c58bd2dd902e62ddfd873edae"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/page_forward_highlighted.png"
+hash = "d99e3e0668888e82d0abccb4d31e212fcb38c3759a955a19d20be7b0b71aa832"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/slot_craftable.png"
+hash = "ebe0fcb0114b21973242ef0f4a358bed1f6999af6c57f9c9a091c8f5a591cd9f"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/slot_many_craftable.png"
+hash = "59c8bc2346d09a1bafc3a0dd6cbfe42f901bea924340ff50ffdd1569da97efc3"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/slot_many_uncraftable.png"
+hash = "2d348e5311b11cc3d381ecab88e46fdb70345595e4c5b9ea7f8d21965ac1fa97"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/slot_uncraftable.png"
+hash = "2839dba463d959cd3810c3e3f0a6d34b28d2db17679159a732fbf518004d487c"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/tab.png"
+hash = "3f86439d6bb40dcf224f2002ae14b982e8e48b4f7b0b499f3d4aec2045a01464"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/recipe_book/tab_selected.png"
+hash = "ac942434ea5d14d28e16d5677dbe1d9f60bb8250495e44f7d6925aa09c897b8d"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/button.png"
+hash = "05bb4e973f70b4b8b2b5d62e5b8ceebecac0e0f7d46b6bd3c99c68e84ae66c03"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/button.png.mcmeta"
+hash = "ae038ca9cbda5e9d01b4702623e493fefbf33c13a6f268518a125d5aa6ee31fa"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/button_disabled.png"
+hash = "f9e8caf7d311c938b034ee378832ca3ee50521afed7a011d0f7aeb11f15164b8"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/button_disabled.png.mcmeta"
+hash = "fe06e7a0500378d2d963ae4071f3ba61a53d23f279ff7057897c3e7ffaed7ab3"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/button_highlighted.png"
+hash = "ae5c085b4d3c519380020ba9d3150bc8acd2c607087de2cb8571e001f4e671c3"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/button_highlighted.png.mcmeta"
+hash = "ae038ca9cbda5e9d01b4702623e493fefbf33c13a6f268518a125d5aa6ee31fa"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/checkbox.png"
+hash = "881ab6ee1f8363d3961aa8fd1d74b89e47906b89ea7af138435f51afce018e87"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/checkbox_highlighted.png"
+hash = "cd5f74c02130b79785483e6a5ff1e294e84283eda72f757e32a0ecfb9dd108d2"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/checkbox_selected.png"
+hash = "c70e5154e247cddb3871cbc1cfa9d200adf82087e4045ae2a2bac99528dafefc"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/checkbox_selected_highlighted.png"
+hash = "47e1555a8094bc7ff022f42b8e761977aff07f2c79b0a250ddd446c9b279cc37"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/cross_button.png"
+hash = "69737099af5f02e7502b424e267043a7a0aa215c2a03d36a7396e39d457994f9"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/cross_button_highlighted.png"
+hash = "a407b58b8f98f9f428cdd41f6fa002ac78be8072c3e1dcbdceaa1f6bf00c16d3"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/page_backward.png"
+hash = "c129a9459ef3fa3441765a58bc0d4010181762102d73ea5b33812f3ca7ea3531"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/page_backward_highlighted.png"
+hash = "92d7d726ba43d1fd0c75b4f1ea1fccc6c63240b8a33953bdffd78a69c8999a4b"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/page_forward.png"
+hash = "b7c86339acd2a64d4a3b216a72a5fecc27b11ee3d684c780880df8bcd5335dc9"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/page_forward_highlighted.png"
+hash = "f67e4cadefd448221bd7979a9a225c2958d5f4579fd4a4858e58b38b7a626bc7"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/scroller.png"
+hash = "3fe68bac4cb914eda4304f45b7c7997fb549559ade5e7fdc9372a34057c719aa"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/scroller.png.mcmeta"
+hash = "021ee38cf5c5e45ec74e2e78e77599e4db11c975aced6cfc05830ce6d87b23c6"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/scroller_background.png"
+hash = "bdd2148e96554e1cf133ba697b41bb8ee54c0538619e705b9e629a8d5013aa63"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/scroller_background.png.mcmeta"
+hash = "021ee38cf5c5e45ec74e2e78e77599e4db11c975aced6cfc05830ce6d87b23c6"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/slider.png"
+hash = "af35c9d117b4901936115eea4cd4a8f516bb435db909ce8662ce2d706f58cbd5"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/slider.png.mcmeta"
+hash = "fe06e7a0500378d2d963ae4071f3ba61a53d23f279ff7057897c3e7ffaed7ab3"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/slider_handle.png"
+hash = "20ae470023b0769d67b405fa82db6ab5c4698b20098ea9dfeca69c1bacd96438"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/slider_handle.png.mcmeta"
+hash = "f249f85c9606dd597dc606b7155edcb7a2717121fb2e23bc36fcaf58aa7e2c29"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/slider_handle_highlighted.png"
+hash = "e9fe04d85d64018ee710d5cf679a42c6f96bb6d5bc41102d8c6e45eb1218d7f6"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/slider_handle_highlighted.png.mcmeta"
+hash = "f249f85c9606dd597dc606b7155edcb7a2717121fb2e23bc36fcaf58aa7e2c29"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/slider_highlighted.png"
+hash = "b39041ed2373608aeaa9b75a69611fc361faf9749a0a604847a54a0a1c0bb7b5"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/slider_highlighted.png.mcmeta"
+hash = "fe06e7a0500378d2d963ae4071f3ba61a53d23f279ff7057897c3e7ffaed7ab3"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/slot_frame.png"
+hash = "5de3f6adec88e6012771e7db5e083aa8d3188a3a9f15a5cec48565faeff6e522"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/tab.png"
+hash = "67f3a54acd0ca1c0695e7ca4f00b334e084733f0a9ebcae4df67652d6b75eae9"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/tab.png.mcmeta"
+hash = "18d808fe2608734319ac9f722c7b24ab8a9ab824cbf47ea1cb762c8c27ff19f2"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/tab_highlighted.png"
+hash = "893cd440b71e2e5fbbe4b8175c10169e56b38721b17a65ab06859a5c13194b1a"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/tab_highlighted.png.mcmeta"
+hash = "18d808fe2608734319ac9f722c7b24ab8a9ab824cbf47ea1cb762c8c27ff19f2"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/tab_selected.png"
+hash = "fc781ae28f757628f9912ee211ba57b573164efc94188d964118ed4569019057"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/tab_selected.png.mcmeta"
+hash = "18d808fe2608734319ac9f722c7b24ab8a9ab824cbf47ea1cb762c8c27ff19f2"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/tab_selected_highlighted.png"
+hash = "04923d2bbdf7cd7c2dfcbb55b63052de64ccf57a38dea5fca5409b28af7e7a7a"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/tab_selected_highlighted.png.mcmeta"
+hash = "18d808fe2608734319ac9f722c7b24ab8a9ab824cbf47ea1cb762c8c27ff19f2"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/text_field.png"
+hash = "e22d1ef86e3d2463694922e28c600d31e5da6c08b4318a4ad9b07d8badd1bc12"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/text_field.png.mcmeta"
+hash = "fe06e7a0500378d2d963ae4071f3ba61a53d23f279ff7057897c3e7ffaed7ab3"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/text_field_highlighted.png"
+hash = "f3aee7a94737952f0b5733fcd5a1bd6944c637252eabb73804c35e78a6d2dbf6"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/sprites/widget/text_field_highlighted.png.mcmeta"
+hash = "fe06e7a0500378d2d963ae4071f3ba61a53d23f279ff7057897c3e7ffaed7ab3"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/tab_header_background.png"
+hash = "a901afae7bdb66678f08a39b32f8a46da9864c8a64fabc0e77a7f12b93df12ba"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/title/background/panorama_0.png"
+hash = "2e952187ddf6a7cf12410bed4209d65b7a10803b2067af6159f3b9f72600602c"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/title/background/panorama_1.png"
+hash = "fb356f89959736112033cafe5e428504bff87cdbf6b8054ed74487d4123fb999"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/title/background/panorama_2.png"
+hash = "47e988d008d1de748d39a93c4401055fca1231112c8da69722340e7417870318"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/title/background/panorama_3.png"
+hash = "eef7eaf672a98abb4d56c06ec692ed64e3005aff133e62a380017fadfc07176f"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/title/background/panorama_4.png"
+hash = "65819d42ef33a465db45cdfd244301d23fcfc47fff713f6304cf6c14e5a3024e"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/title/background/panorama_5.png"
+hash = "3a5d29906fb757d3c57211e1d04150808cf425367b5dfa1121ffd428c8d17b45"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/title/edition.png"
+hash = "a29a10f4ef28030a3b5fc54479b2ba4209fd3884bc9d7de7d300dad963bca428"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/title/edition.png.mcmeta"
+hash = "a4f5e3c3235dd128ee6d2ce397217e8c77037dbcf641aaa5bef65824e3b4b168"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/title/minceraft.png"
+hash = "f547f0e1fb2b0c553b0cc28133f3d41629bb07cfe3f2d81a9027607d741abfde"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/title/minceraft.png.mcmeta"
+hash = "a4f5e3c3235dd128ee6d2ce397217e8c77037dbcf641aaa5bef65824e3b4b168"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/title/minecraft.png"
+hash = "b977b33736509ebcbb34a350fb2470098ff1df70c4d40afb9c05db52e7ebb30a"
+
+[[files]]
+file = "resourcepacks/smp-ui/assets/minecraft/textures/gui/title/minecraft.png.mcmeta"
+hash = "a4f5e3c3235dd128ee6d2ce397217e8c77037dbcf641aaa5bef65824e3b4b168"
+
+[[files]]
+file = "resourcepacks/smp-ui/pack.mcmeta"
+hash = "6c136a7f64c4bd6b0e465f28c3e3940fc3e52f98b88964e63b8a6440180c38c5"

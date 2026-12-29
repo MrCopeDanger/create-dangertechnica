@@ -1,0 +1,13 @@
+name = "Better Contraption Diagram"
+filename = "better_contraption_diagram-1.2.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/DX0OFVMh/versions/Xw3a8A1Q/better_contraption_diagram-1.2.4.jar"
+hash-format = "sha512"
+hash = "84f16f2425b9ea561d9641617316315ba23a48a6fb1d2040d58efe0b9f29761835bc08c7891b6839ea66b380b85495966cad892bb89673d1e6debddfb50bc1ad"
+
+[update]
+[update.modrinth]
+mod-id = "DX0OFVMh"
+version = "Xw3a8A1Q"

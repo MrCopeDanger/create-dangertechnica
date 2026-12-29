@@ -1,0 +1,2 @@
+version:3955
+resourcePacks:["vanilla","mod_resources","file/smp-ui"]

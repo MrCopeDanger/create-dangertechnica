@@ -1,0 +1,13 @@
+name = "Create Aeronautics Structures"
+filename = "structures-1.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PZIWeQhv/versions/xIjubzHk/structures-1.5.jar"
+hash-format = "sha512"
+hash = "6fdbff02b3b02d4860f80d2ae4a64416e8ef66d5e4ec30652ef633cd50d461eaa8304c2c92d4262c7ea40e4d0d188dcd877b33395bd58280dd9bce32fa88b84a"
+
+[update]
+[update.modrinth]
+mod-id = "PZIWeQhv"
+version = "xIjubzHk"

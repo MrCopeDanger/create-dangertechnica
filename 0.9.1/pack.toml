@@ -1,0 +1,13 @@
+name = "Create DangerTechnica"
+author = "cope"
+version = "0.9.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "b9afc61ad6a8314837dce5bb2932961028a0323425dccb29a14aebf3dc2090c1"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.269"
